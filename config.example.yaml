@@ -1,0 +1,22 @@
+# tmux-ai 配置文件示例
+# 复制此文件到 ~/.tmux-ai/config.yaml 并修改相应配置
+
+ai:
+  # AI提供商: openai, anthropic, local
+  provider: "openai"
+
+  # API密钥 (从AI服务提供商获取)
+  api_key: "your-api-key-here"
+
+  # API基础URL
+  # OpenAI: https://api.openai.com/v1
+  # Anthropic: https://api.anthropic.com
+  # 本地: http://localhost:8000
+  base_url: "https://api.openai.com/v1"
+
+  # 使用的模型
+  # OpenAI: gpt-3.5-turbo, gpt-4, gpt-4-turbo
+  # Anthropic: claude-3-sonnet, claude-3-opus
+  model: "gpt-3.5-turbo"
+# 注意: 请将 api_key 替换为你的实际API密钥
+# 不要将此文件提交到版本控制系统中
